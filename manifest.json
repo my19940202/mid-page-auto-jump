@@ -8,11 +8,15 @@
   "host_permissions": [
     "*://weixin110.qq.com/*",
     "*://link.csdn.net/*",
-    "*://link.juejin.cn/*"
+    "*://link.juejin.cn/*",
+    "*://*.csdn.net/*",
+    "*://*.juejin.cn/*",
+    "*://x.com/*",
+    "*://*.facebook.com/*"
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "中间页自动跳转"
+    "default_title": "免跳直达"
   },
   "content_scripts": [
     {
@@ -22,6 +26,16 @@
         "*://link.juejin.cn/*"
       ],
       "js": ["content.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "*://*.csdn.net/*",
+        "*://*.juejin.cn/*",
+        "*://x.com/*",
+        "*://*.facebook.com/*"
+      ],
+      "js": ["content-rewrite.js"],
       "run_at": "document_idle"
     }
   ]
