@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "免跳直达",
+  "version": "1.0.0",
+  "description": "自动跳过中间跳转页（微信安全提示、CSDN外链、掘金外链等），直达目标网址",
+  "permissions": ["storage"],
+  "icons": { "48": "icon.png", "128": "icon.png" },
+  "host_permissions": [
+    "*://weixin110.qq.com/*",
+    "*://link.csdn.net/*",
+    "*://link.juejin.cn/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "中间页自动跳转"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://weixin110.qq.com/*",
+        "*://link.csdn.net/*",
+        "*://link.juejin.cn/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
