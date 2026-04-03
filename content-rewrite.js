@@ -5,6 +5,7 @@
     "link.juejin.cn": "target",
     "link.csdn.net": "target",
     "l.facebook.com": "u",
+    "l.threads.com": "u",
   };
 
   const MARKER = "data-mpaj-rewritten";

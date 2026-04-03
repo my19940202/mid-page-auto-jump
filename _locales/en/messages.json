@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Mid-page Skip"
+  },
+  "extDescription": {
+    "message": "Skip intermediary pages (WeChat safety, CSDN/Juejin outbound links, etc.) and open the destination URL directly"
+  },
+  "actionTitle": {
+    "message": "Mid-page Skip"
+  }
+}

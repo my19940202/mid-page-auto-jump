@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "免跳直达"
+  },
+  "extDescription": {
+    "message": "自动跳过中间跳转页（微信安全提示、CSDN 外链、掘金外链等），直达目标网址"
+  },
+  "actionTitle": {
+    "message": "免跳直达"
+  }
+}
