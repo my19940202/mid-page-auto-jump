@@ -55,6 +55,10 @@
     return null;
   }
 
+  function hasTruncatedUrlText(text) {
+    return typeof text === "string" && (text.includes("...") || text.includes("…"));
+  }
+
   function isRedirectHost(hostname) {
     return hostname in REDIRECT_MAP || hostname === "t.co";
   }
@@ -89,6 +93,12 @@
     }
 
     if (isSameBaseDomain(targetHostname) && !isRedirectHost(targetHostname)) return;
+
+    // X/Twitter may shorten the visible destination text. Do not rewrite or
+    // intercept these links because the displayed URL is incomplete.
+    if (targetHostname === "t.co" && hasTruncatedUrlText(anchor.textContent)) {
+      return;
+    }
 
     let realUrl = extractRealUrl(href);
 
