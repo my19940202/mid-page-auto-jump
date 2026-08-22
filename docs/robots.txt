@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://autojump.aizeten.me/sitemap.xml

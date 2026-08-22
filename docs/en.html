@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mid-page Skip - Skip WeChat, Juejin, and CSDN redirect pages</title>
+  <meta name="description" content="Mid-page Skip saves you an extra click on WeChat safety pages, CSDN and Juejin outbound redirects, and X, Facebook, and Threads link wrappers.">
+  <link rel="canonical" href="https://autojump.aizeten.me/en.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://autojump.aizeten.me/">
+  <link rel="alternate" hreflang="en" href="https://autojump.aizeten.me/en.html">
+  <link rel="alternate" hreflang="x-default" href="https://autojump.aizeten.me/">
+  <meta name="theme-color" content="#3B82F6">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Mid-page Skip - Skip WeChat, Juejin, and CSDN redirect pages">
+  <meta property="og:description" content="Resolves the real destination URL and navigates there automatically on supported intermediary pages.">
+  <meta property="og:url" content="https://autojump.aizeten.me/en.html">
+  <meta property="og:image" content="https://autojump.aizeten.me/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mid-page Skip - Skip WeChat, Juejin, and CSDN redirect pages">
+  <meta name="twitter:description" content="Resolves the real destination URL and navigates there automatically on supported intermediary pages.">
+  <meta name="twitter:image" content="https://autojump.aizeten.me/og.png">
+  <link rel="icon" href="./favicon.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Mid-page Skip",
+        "alternateName": "免跳直达",
+        "url": "https://autojump.aizeten.me/en.html",
+        "image": "https://autojump.aizeten.me/og.png",
+        "description": "Skip intermediary pages and open the destination URL directly on supported sites.",
+        "applicationCategory": "BrowserApplication",
+        "operatingSystem": "Chrome, Chromium",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "installUrl": "https://chromewebstore.google.com/detail/fpljgabmnoghfieaoehmcjgfelboedda"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Mid-page Skip?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Chrome extension that resolves the real destination URL on supported safety warnings and outbound-link gate pages, then navigates there automatically."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which sites are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "WeChat weixin110-style confirmations, CSDN and Juejin outbound redirect pages, and X, Facebook, and Threads link wrappers, only where the extension is enabled."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why do some links still ask me to continue?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The extension only runs on declared host patterns. Unsupported sites keep their original interstitial."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it collect browsing data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No browsing history is uploaded. It uses storage plus host access for listed sites. The auto-jump count stays in local browser storage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work in Edge?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Chromium-based browsers such as Microsoft Edge can usually install Chrome Web Store extensions. Follow the store listing for your browser."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./en.html">
+        <h1><span>Mid-page</span> Skip</h1>
+        <span class="slogan">Skip the extra click</span>
+      </a>
+      <nav class="nav" aria-label="Page">
+        <a href="./en.html" aria-current="page">Home</a>
+        <a href="#scenes">Use cases</a>
+        <a href="#features">Features</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch">
+          <a href="./" lang="zh-CN">中文</a>
+          ·
+          <span aria-current="true">English</span>
+        </div>
+        <a class="btn" href="https://chromewebstore.google.com/detail/fpljgabmnoghfieaoehmcjgfelboedda" target="_blank" rel="noopener">Add to Chrome</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro wrap">
+      <p>Mid-page Skip saves you an extra click on common security warnings and outbound-link gate pages. It resolves the real destination URL and navigates there automatically when you land on supported intermediary pages.</p>
+    </section>
+
+    <section class="feature-grid wrap" id="scenes" aria-label="Use cases and features">
+      <article class="feature">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect class="icon-bg" width="48" height="48" rx="12"/>
+          <path d="M14 18.5c0-3.038 3.582-5.5 8-5.5s8 2.462 8 5.5-3.582 5.5-8 5.5c-.7 0-1.38-.06-2.03-.17L16 26l.9-2.7C14.74 22.2 14 20.45 14 18.5Z" fill="#3B82F6"/>
+          <path d="M24 28.2c4.05.55 7.55 2.2 8.7 4.3l.8 2.5-3.6-1.35C28.7 33.9 26.5 34 24.2 33.7" stroke="#60A5FA" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <div class="feature-head">
+            <h2>WeChat safety pages</h2>
+            <div class="tags"><span class="tag">Continue</span><span class="tag">weixin110</span></div>
+          </div>
+          <p>WeChat weixin110-style safety confirmations before opening external links.</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect class="icon-bg" width="48" height="48" rx="12"/>
+          <path d="M16 18h16v16H16V18Z" stroke="#3B82F6" stroke-width="2.2" rx="2"/>
+          <path d="M20 22h8M20 26h8M20 30h5" stroke="#60A5FA" stroke-width="2" stroke-linecap="round"/>
+          <path d="M19 15h10v4H19V15Z" fill="#3B82F6"/>
+        </svg>
+        <div>
+          <div class="feature-head">
+            <h2>CSDN outbound pages</h2>
+            <div class="tags"><span class="tag">Link warning</span></div>
+          </div>
+          <p>Skip CSDN outbound redirect pages and open the target URL directly.</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect class="icon-bg" width="48" height="48" rx="12"/>
+          <path d="M24 13l8.5 14.5H15.5L24 13Z" fill="#3B82F6"/>
+          <path d="M16.5 30.5h15L24 35.5 16.5 30.5Z" fill="#60A5FA"/>
+        </svg>
+        <div>
+          <div class="feature-head">
+            <h2>Juejin outbound pages</h2>
+            <div class="tags"><span class="tag">Link warning</span></div>
+          </div>
+          <p>Skip Juejin outbound redirect pages and avoid the extra click.</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect class="icon-bg" width="48" height="48" rx="12"/>
+          <circle cx="17" cy="18" r="3.2" fill="#3B82F6"/>
+          <circle cx="32" cy="16" r="2.6" fill="#60A5FA"/>
+          <circle cx="30" cy="31" r="3.2" fill="#3B82F6"/>
+          <path d="M20 19.2 28.4 30M19.6 20.4 30 17.2" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <div class="feature-head">
+            <h2>X / Facebook / Threads</h2>
+            <div class="tags"><span class="tag">Link wrappers</span></div>
+          </div>
+          <p>Unwrap redirect-parameter links where the extension is enabled for that site.</p>
+        </div>
+      </article>
+
+      <article class="feature" id="features">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect class="icon-bg" width="48" height="48" rx="12"/>
+          <path d="M14 24h12" stroke="#60A5FA" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M24 16.5 34 24 24 31.5V16.5Z" fill="#3B82F6"/>
+        </svg>
+        <div>
+          <div class="feature-head">
+            <h2>Automatic continuation</h2>
+            <div class="tags"><span class="tag">No extra click</span></div>
+          </div>
+          <p>Automatic continuation to the target URL on supported sites.</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect class="icon-bg" width="48" height="48" rx="12"/>
+          <rect x="15" y="14" width="18" height="20" rx="3" fill="#3B82F6"/>
+          <path d="M20 22h8M20 26h6" stroke="#DBEAFE" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="31" cy="33" r="5" fill="#60A5FA"/>
+          <path d="M29 33h4" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <div class="feature-head">
+            <h2>Jump counter</h2>
+            <div class="tags"><span class="tag">Toolbar popup</span></div>
+          </div>
+          <p>The toolbar popup shows a total auto-jump count.</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect class="icon-bg" width="48" height="48" rx="12"/>
+          <path d="M16 16h16v16H16V16Z" stroke="#3B82F6" stroke-width="2.2"/>
+          <path d="M16 21h16M16 27h16M22 16v16" stroke="#60A5FA" stroke-width="2"/>
+        </svg>
+        <div>
+          <div class="feature-head">
+            <h2>Supported hosts</h2>
+            <div class="tags"><span class="tag">Matches permissions</span></div>
+          </div>
+          <p>Expandable list of supported host patterns, aligned with extension permissions.</p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect class="icon-bg" width="48" height="48" rx="12"/>
+          <circle cx="24" cy="24" r="9" stroke="#3B82F6" stroke-width="2.2"/>
+          <path d="M24 15v18M15 24h18" stroke="#60A5FA" stroke-width="2"/>
+          <path d="M18.2 18.2c3.2 2.2 8.4 2.2 11.6 0M18.2 29.8c3.2-2.2 8.4-2.2 11.6 0" stroke="#3B82F6" stroke-width="1.8" fill="none"/>
+        </svg>
+        <div>
+          <div class="feature-head">
+            <h2>Chinese / English</h2>
+            <div class="tags"><span class="tag">System theme</span></div>
+          </div>
+          <p>Chinese / English UI text and light / dark appearance following the system theme.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="panel wrap" id="privacy">
+      <h2>Permissions and privacy</h2>
+      <p>The extension requests <code>storage</code> and host access only for declared sites. It does not ask for all-URL access. The auto-jump count stays in local browser storage. Browsing history is not uploaded.</p>
+      <p>Declared hosts:</p>
+      <ul class="hosts">
+        <li>weixin110.qq.com</li>
+        <li>link.csdn.net</li>
+        <li>link.juejin.cn</li>
+        <li>*.csdn.net</li>
+        <li>*.juejin.cn</li>
+        <li>x.com</li>
+        <li>*.facebook.com</li>
+        <li>*.threads.net</li>
+        <li>*.threads.com</li>
+      </ul>
+    </section>
+
+    <section class="panel wrap" id="faq">
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details>
+          <summary>What is Mid-page Skip?</summary>
+          <p>A Chrome extension that resolves the real destination URL on supported safety warnings and outbound-link gate pages, then navigates there automatically.</p>
+        </details>
+        <details>
+          <summary>Which sites are supported?</summary>
+          <p>WeChat weixin110-style confirmations, CSDN and Juejin outbound redirects, and X, Facebook, and Threads link wrappers, only where the extension is enabled.</p>
+        </details>
+        <details>
+          <summary>Why do some links still ask me to continue?</summary>
+          <p>The extension only runs on declared host patterns. Unsupported sites keep their original interstitial.</p>
+        </details>
+        <details>
+          <summary>Does it collect browsing data?</summary>
+          <p>No browsing history is uploaded. The jump count is stored locally. Permissions cover only the hosts listed above.</p>
+        </details>
+        <details>
+          <summary>Does it work in Edge or other Chromium browsers?</summary>
+          <p>Usually yes, via the Chrome Web Store. Follow the store listing for your browser.</p>
+        </details>
+        <details>
+          <summary>How do I turn it off?</summary>
+          <p>Open the browser extensions page, then disable or remove Mid-page Skip.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Mid-page Skip / 免跳直达</span>
+      <span>
+        <a href="#privacy">Privacy</a>
+        ·
+        <a href="./" lang="zh-CN">中文</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
